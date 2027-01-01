@@ -1,0 +1,888 @@
+{
+  "source": {
+    "name": "Phosphor Icons",
+    "package": "@phosphor-icons/core",
+    "version": "2.1.1",
+    "license": "MIT",
+    "homepage": "https://phosphoricons.com",
+    "repository": "https://github.com/phosphor-icons/core"
+  },
+  "usage": {
+    "weight": "light（底栏选中态 *_selected.svg 使用 fill）",
+    "color": "currentColor（由 ThemeIcon.fillColor 按主题 token 着色）",
+    "viewBox": "0 0 256 256"
+  },
+  "count": 174,
+  "icons": [
+    {
+      "file": "key_docker.svg",
+      "weight": "light",
+      "phosphor": "package-light"
+    },
+    {
+      "file": "key_ports.svg",
+      "weight": "light",
+      "phosphor": "plugs-connected-light"
+    },
+    {
+      "file": "key_services.svg",
+      "weight": "light",
+      "phosphor": "stack-light"
+    },
+    {
+      "file": "key_share.svg",
+      "weight": "light",
+      "phosphor": "share-network-light"
+    },
+    {
+      "file": "key_storage.svg",
+      "weight": "light",
+      "phosphor": "database-light"
+    },
+    {
+      "file": "nav_123.svg",
+      "weight": "light",
+      "phosphor": "list-numbers-light"
+    },
+    {
+      "file": "nav_account_box.svg",
+      "weight": "light",
+      "phosphor": "user-square-light"
+    },
+    {
+      "file": "nav_add.svg",
+      "weight": "light",
+      "phosphor": "plus-light"
+    },
+    {
+      "file": "nav_add_alarm.svg",
+      "weight": "light",
+      "phosphor": "alarm-light"
+    },
+    {
+      "file": "nav_agent.svg",
+      "weight": "light",
+      "phosphor": "robot-light"
+    },
+    {
+      "file": "nav_alarm.svg",
+      "weight": "light",
+      "phosphor": "alarm-light"
+    },
+    {
+      "file": "nav_all_inclusive.svg",
+      "weight": "light",
+      "phosphor": "infinity-light"
+    },
+    {
+      "file": "nav_app.svg",
+      "weight": "light",
+      "phosphor": "app-window-light"
+    },
+    {
+      "file": "nav_article.svg",
+      "weight": "light",
+      "phosphor": "article-light"
+    },
+    {
+      "file": "nav_autoMode.svg",
+      "weight": "light",
+      "phosphor": "arrows-clockwise-light"
+    },
+    {
+      "file": "nav_auto_awesome.svg",
+      "weight": "light",
+      "phosphor": "sparkle-light"
+    },
+    {
+      "file": "nav_auto_mode.svg",
+      "weight": "light",
+      "phosphor": "arrows-clockwise-light"
+    },
+    {
+      "file": "nav_back.svg",
+      "weight": "light",
+      "phosphor": "arrow-left-light"
+    },
+    {
+      "file": "nav_backup.svg",
+      "weight": "light",
+      "phosphor": "cloud-arrow-up-light"
+    },
+    {
+      "file": "nav_backupOutlined.svg",
+      "weight": "light",
+      "phosphor": "cloud-arrow-up-light"
+    },
+    {
+      "file": "nav_block.svg",
+      "weight": "light",
+      "phosphor": "prohibit-light"
+    },
+    {
+      "file": "nav_blur.svg",
+      "weight": "light",
+      "phosphor": "aperture-light"
+    },
+    {
+      "file": "nav_bolt.svg",
+      "weight": "light",
+      "phosphor": "lightning-light"
+    },
+    {
+      "file": "nav_bx_server.svg",
+      "weight": "light",
+      "phosphor": "hard-drives-light"
+    },
+    {
+      "file": "nav_call_split.svg",
+      "weight": "light",
+      "phosphor": "tree-structure-light"
+    },
+    {
+      "file": "nav_chart_bar.svg",
+      "weight": "light",
+      "phosphor": "chart-bar-light"
+    },
+    {
+      "file": "nav_check.svg",
+      "weight": "light",
+      "phosphor": "check-light"
+    },
+    {
+      "file": "nav_check_circle.svg",
+      "weight": "light",
+      "phosphor": "check-circle-light"
+    },
+    {
+      "file": "nav_chevron_right.svg",
+      "weight": "light",
+      "phosphor": "caret-right-light"
+    },
+    {
+      "file": "nav_chevron_right_android.svg",
+      "weight": "light",
+      "phosphor": "caret-right-light"
+    },
+    {
+      "file": "nav_clean.svg",
+      "weight": "light",
+      "phosphor": "broom-light"
+    },
+    {
+      "file": "nav_clear_all.svg",
+      "weight": "light",
+      "phosphor": "eraser-light"
+    },
+    {
+      "file": "nav_close.svg",
+      "weight": "light",
+      "phosphor": "x-light"
+    },
+    {
+      "file": "nav_cloud.svg",
+      "weight": "light",
+      "phosphor": "cloud-light"
+    },
+    {
+      "file": "nav_cloudOutlined.svg",
+      "weight": "light",
+      "phosphor": "cloud-light"
+    },
+    {
+      "file": "nav_cloud_sync_outlined.svg",
+      "weight": "light",
+      "phosphor": "cloud-check-light"
+    },
+    {
+      "file": "nav_code.svg",
+      "weight": "light",
+      "phosphor": "code-light"
+    },
+    {
+      "file": "nav_code_line.svg",
+      "weight": "light",
+      "phosphor": "code-light"
+    },
+    {
+      "file": "nav_collapse.svg",
+      "weight": "light",
+      "phosphor": "caret-up-light"
+    },
+    {
+      "file": "nav_content_paste.svg",
+      "weight": "light",
+      "phosphor": "clipboard-light"
+    },
+    {
+      "file": "nav_copy.svg",
+      "weight": "light",
+      "phosphor": "copy-light"
+    },
+    {
+      "file": "nav_dark.svg",
+      "weight": "light",
+      "phosphor": "moon-light"
+    },
+    {
+      "file": "nav_dashboard.svg",
+      "weight": "light",
+      "phosphor": "grid-four-light"
+    },
+    {
+      "file": "nav_delete.svg",
+      "weight": "light",
+      "phosphor": "trash-light"
+    },
+    {
+      "file": "nav_desktop.svg",
+      "weight": "light",
+      "phosphor": "desktop-light"
+    },
+    {
+      "file": "nav_disk.svg",
+      "weight": "light",
+      "phosphor": "database-light"
+    },
+    {
+      "file": "nav_dns.svg",
+      "weight": "light",
+      "phosphor": "globe-stand-light"
+    },
+    {
+      "file": "nav_down.svg",
+      "weight": "light",
+      "phosphor": "arrow-down-light"
+    },
+    {
+      "file": "nav_download.svg",
+      "weight": "light",
+      "phosphor": "download-simple-light"
+    },
+    {
+      "file": "nav_drag.svg",
+      "weight": "light",
+      "phosphor": "dots-six-vertical-light"
+    },
+    {
+      "file": "nav_edit.svg",
+      "weight": "light",
+      "phosphor": "pencil-simple-light"
+    },
+    {
+      "file": "nav_error.svg",
+      "weight": "light",
+      "phosphor": "x-circle-light"
+    },
+    {
+      "file": "nav_expand.svg",
+      "weight": "light",
+      "phosphor": "caret-down-light"
+    },
+    {
+      "file": "nav_eye.svg",
+      "weight": "light",
+      "phosphor": "eye-light"
+    },
+    {
+      "file": "nav_eye_off.svg",
+      "weight": "light",
+      "phosphor": "eye-slash-light"
+    },
+    {
+      "file": "nav_file_download_outlined.svg",
+      "weight": "light",
+      "phosphor": "file-arrow-down-light"
+    },
+    {
+      "file": "nav_file_present.svg",
+      "weight": "light",
+      "phosphor": "file-text-light"
+    },
+    {
+      "file": "nav_folder.svg",
+      "weight": "light",
+      "phosphor": "folder-light"
+    },
+    {
+      "file": "nav_folderOutlined.svg",
+      "weight": "light",
+      "phosphor": "folder-light"
+    },
+    {
+      "file": "nav_font.svg",
+      "weight": "light",
+      "phosphor": "text-aa-light"
+    },
+    {
+      "file": "nav_fullscreen.svg",
+      "weight": "light",
+      "phosphor": "corners-out-light"
+    },
+    {
+      "file": "nav_globe.svg",
+      "weight": "light",
+      "phosphor": "globe-light"
+    },
+    {
+      "file": "nav_grid_view.svg",
+      "weight": "light",
+      "phosphor": "squares-four-light"
+    },
+    {
+      "file": "nav_hdd.svg",
+      "weight": "light",
+      "phosphor": "database-light"
+    },
+    {
+      "file": "nav_health.svg",
+      "weight": "light",
+      "phosphor": "heart-light"
+    },
+    {
+      "file": "nav_heartbeat.svg",
+      "weight": "light",
+      "phosphor": "heartbeat-light"
+    },
+    {
+      "file": "nav_help.svg",
+      "weight": "light",
+      "phosphor": "question-light"
+    },
+    {
+      "file": "nav_home.svg",
+      "weight": "light",
+      "phosphor": "house-light"
+    },
+    {
+      "file": "nav_iconpack.svg",
+      "weight": "light",
+      "phosphor": "squares-four-light"
+    },
+    {
+      "file": "nav_inbox.svg",
+      "weight": "light",
+      "phosphor": "tray-light"
+    },
+    {
+      "file": "nav_inboxOutlined.svg",
+      "weight": "light",
+      "phosphor": "tray-light"
+    },
+    {
+      "file": "nav_info.svg",
+      "weight": "light",
+      "phosphor": "info-light"
+    },
+    {
+      "file": "nav_infoOutlined.svg",
+      "weight": "light",
+      "phosphor": "info-light"
+    },
+    {
+      "file": "nav_insert_drive_file.svg",
+      "weight": "light",
+      "phosphor": "file-light"
+    },
+    {
+      "file": "nav_ios_share.svg",
+      "weight": "light",
+      "phosphor": "share-network-light"
+    },
+    {
+      "file": "nav_key.svg",
+      "weight": "light",
+      "phosphor": "key-light"
+    },
+    {
+      "file": "nav_keyOutlined.svg",
+      "weight": "light",
+      "phosphor": "key-light"
+    },
+    {
+      "file": "nav_key_alt.svg",
+      "weight": "light",
+      "phosphor": "key-light"
+    },
+    {
+      "file": "nav_keyboard.svg",
+      "weight": "light",
+      "phosphor": "keyboard-light"
+    },
+    {
+      "file": "nav_keyboard_arrow_right.svg",
+      "weight": "light",
+      "phosphor": "caret-right-light"
+    },
+    {
+      "file": "nav_label.svg",
+      "weight": "light",
+      "phosphor": "tag-light"
+    },
+    {
+      "file": "nav_light.svg",
+      "weight": "light",
+      "phosphor": "sun-light"
+    },
+    {
+      "file": "nav_lightbulb.svg",
+      "weight": "light",
+      "phosphor": "lightbulb-light"
+    },
+    {
+      "file": "nav_line_height.svg",
+      "weight": "light",
+      "phosphor": "line-segments-light"
+    },
+    {
+      "file": "nav_link.svg",
+      "weight": "light",
+      "phosphor": "link-light"
+    },
+    {
+      "file": "nav_lock.svg",
+      "weight": "light",
+      "phosphor": "lock-light"
+    },
+    {
+      "file": "nav_map.svg",
+      "weight": "light",
+      "phosphor": "map-trifold-light"
+    },
+    {
+      "file": "nav_memory.svg",
+      "weight": "light",
+      "phosphor": "cpu-light"
+    },
+    {
+      "file": "nav_more.svg",
+      "weight": "light",
+      "phosphor": "dots-three-light"
+    },
+    {
+      "file": "nav_motion.svg",
+      "weight": "light",
+      "phosphor": "wind-light"
+    },
+    {
+      "file": "nav_net.svg",
+      "weight": "light",
+      "phosphor": "tree-structure-light"
+    },
+    {
+      "file": "nav_network.svg",
+      "weight": "light",
+      "phosphor": "globe-hemisphere-west-light"
+    },
+    {
+      "file": "nav_notes.svg",
+      "weight": "light",
+      "phosphor": "note-pencil-light"
+    },
+    {
+      "file": "nav_opacity.svg",
+      "weight": "light",
+      "phosphor": "drop-half-bottom-light"
+    },
+    {
+      "file": "nav_palette.svg",
+      "weight": "light",
+      "phosphor": "palette-light"
+    },
+    {
+      "file": "nav_password.svg",
+      "weight": "light",
+      "phosphor": "password-light"
+    },
+    {
+      "file": "nav_person.svg",
+      "weight": "light",
+      "phosphor": "user-light"
+    },
+    {
+      "file": "nav_pip.svg",
+      "weight": "light",
+      "phosphor": "picture-in-picture-light"
+    },
+    {
+      "file": "nav_play.svg",
+      "weight": "light",
+      "phosphor": "play-light"
+    },
+    {
+      "file": "nav_power.svg",
+      "weight": "light",
+      "phosphor": "power-light"
+    },
+    {
+      "file": "nav_privacy.svg",
+      "weight": "light",
+      "phosphor": "shield-check-light"
+    },
+    {
+      "file": "nav_process.svg",
+      "weight": "light",
+      "phosphor": "list-checks-light"
+    },
+    {
+      "file": "nav_qr_code_scanner.svg",
+      "weight": "light",
+      "phosphor": "qr-code-light"
+    },
+    {
+      "file": "nav_ram.svg",
+      "weight": "light",
+      "phosphor": "memory-light"
+    },
+    {
+      "file": "nav_reboot.svg",
+      "weight": "light",
+      "phosphor": "arrow-clockwise-light"
+    },
+    {
+      "file": "nav_refresh.svg",
+      "weight": "light",
+      "phosphor": "arrows-clockwise-light"
+    },
+    {
+      "file": "nav_rename.svg",
+      "weight": "light",
+      "phosphor": "pencil-simple-light"
+    },
+    {
+      "file": "nav_restart_alt.svg",
+      "weight": "light",
+      "phosphor": "arrow-counter-clockwise-light"
+    },
+    {
+      "file": "nav_save.svg",
+      "weight": "light",
+      "phosphor": "floppy-disk-light"
+    },
+    {
+      "file": "nav_schedule.svg",
+      "weight": "light",
+      "phosphor": "clock-light"
+    },
+    {
+      "file": "nav_scheme.svg",
+      "weight": "light",
+      "phosphor": "swatches-light"
+    },
+    {
+      "file": "nav_search.svg",
+      "weight": "light",
+      "phosphor": "magnifying-glass-light"
+    },
+    {
+      "file": "nav_search_off.svg",
+      "weight": "light",
+      "phosphor": "magnifying-glass-minus-light"
+    },
+    {
+      "file": "nav_sell.svg",
+      "weight": "light",
+      "phosphor": "tag-light"
+    },
+    {
+      "file": "nav_server.svg",
+      "weight": "light",
+      "phosphor": "hard-drives-light"
+    },
+    {
+      "file": "nav_serverOutlined.svg",
+      "weight": "light",
+      "phosphor": "hard-drives-light"
+    },
+    {
+      "file": "nav_settings.svg",
+      "weight": "light",
+      "phosphor": "gear-six-light"
+    },
+    {
+      "file": "nav_share.svg",
+      "weight": "light",
+      "phosphor": "share-network-light"
+    },
+    {
+      "file": "nav_shield.svg",
+      "weight": "light",
+      "phosphor": "shield-check-light"
+    },
+    {
+      "file": "nav_show_chart.svg",
+      "weight": "light",
+      "phosphor": "chart-line-up-light"
+    },
+    {
+      "file": "nav_snippet.svg",
+      "weight": "light",
+      "phosphor": "code-block-light"
+    },
+    {
+      "file": "nav_sort.svg",
+      "weight": "light",
+      "phosphor": "sort-ascending-light"
+    },
+    {
+      "file": "nav_speed.svg",
+      "weight": "light",
+      "phosphor": "speedometer-light"
+    },
+    {
+      "file": "nav_storage.svg",
+      "weight": "light",
+      "phosphor": "database-light"
+    },
+    {
+      "file": "nav_store.svg",
+      "weight": "light",
+      "phosphor": "storefront-light"
+    },
+    {
+      "file": "nav_style.svg",
+      "weight": "light",
+      "phosphor": "paint-brush-light"
+    },
+    {
+      "file": "nav_swap.svg",
+      "weight": "light",
+      "phosphor": "arrows-down-up-light"
+    },
+    {
+      "file": "nav_swap_horiz.svg",
+      "weight": "light",
+      "phosphor": "arrows-left-right-light"
+    },
+    {
+      "file": "nav_sync.svg",
+      "weight": "light",
+      "phosphor": "arrows-clockwise-light"
+    },
+    {
+      "file": "nav_syncDisabled.svg",
+      "weight": "light",
+      "phosphor": "cloud-slash-light"
+    },
+    {
+      "file": "nav_sync_disabled.svg",
+      "weight": "light",
+      "phosphor": "cloud-slash-light"
+    },
+    {
+      "file": "nav_tabs.svg",
+      "weight": "light",
+      "phosphor": "tabs-light"
+    },
+    {
+      "file": "nav_tag.svg",
+      "weight": "light",
+      "phosphor": "tag-light"
+    },
+    {
+      "file": "nav_terminal.svg",
+      "weight": "light",
+      "phosphor": "terminal-window-light"
+    },
+    {
+      "file": "nav_theme_mode.svg",
+      "weight": "light",
+      "phosphor": "circle-half-light"
+    },
+    {
+      "file": "nav_thermostat.svg",
+      "weight": "light",
+      "phosphor": "thermometer-light"
+    },
+    {
+      "file": "nav_tips_and_updates.svg",
+      "weight": "light",
+      "phosphor": "lightbulb-light"
+    },
+    {
+      "file": "nav_traffic.svg",
+      "weight": "light",
+      "phosphor": "arrows-down-up-light"
+    },
+    {
+      "file": "nav_transfer.svg",
+      "weight": "light",
+      "phosphor": "arrows-left-right-light"
+    },
+    {
+      "file": "nav_translate.svg",
+      "weight": "light",
+      "phosphor": "translate-light"
+    },
+    {
+      "file": "nav_tune.svg",
+      "weight": "light",
+      "phosphor": "sliders-horizontal-light"
+    },
+    {
+      "file": "nav_tv.svg",
+      "weight": "light",
+      "phosphor": "television-simple-light"
+    },
+    {
+      "file": "nav_undo.svg",
+      "weight": "light",
+      "phosphor": "arrow-u-up-left-light"
+    },
+    {
+      "file": "nav_unfoldMore.svg",
+      "weight": "light",
+      "phosphor": "caret-up-down-light"
+    },
+    {
+      "file": "nav_unfold_more_android.svg",
+      "weight": "light",
+      "phosphor": "caret-down-light"
+    },
+    {
+      "file": "nav_unlock.svg",
+      "weight": "light",
+      "phosphor": "lock-open-light"
+    },
+    {
+      "file": "nav_up.svg",
+      "weight": "light",
+      "phosphor": "arrow-up-light"
+    },
+    {
+      "file": "nav_upload.svg",
+      "weight": "light",
+      "phosphor": "upload-simple-light"
+    },
+    {
+      "file": "nav_user.svg",
+      "weight": "light",
+      "phosphor": "user-light"
+    },
+    {
+      "file": "nav_users.svg",
+      "weight": "light",
+      "phosphor": "users-light"
+    },
+    {
+      "file": "nav_verifiedUserOutlined.svg",
+      "weight": "light",
+      "phosphor": "user-circle-check-light"
+    },
+    {
+      "file": "nav_verified_user_outlined.svg",
+      "weight": "light",
+      "phosphor": "user-circle-check-light"
+    },
+    {
+      "file": "nav_view_agenda.svg",
+      "weight": "light",
+      "phosphor": "rows-light"
+    },
+    {
+      "file": "nav_view_in_ar.svg",
+      "weight": "light",
+      "phosphor": "cube-light"
+    },
+    {
+      "file": "nav_view_list.svg",
+      "weight": "light",
+      "phosphor": "list-bullets-light"
+    },
+    {
+      "file": "nav_wallpaper.svg",
+      "weight": "light",
+      "phosphor": "image-light"
+    },
+    {
+      "file": "nav_warning.svg",
+      "weight": "light",
+      "phosphor": "warning-light"
+    },
+    {
+      "file": "nav_web.svg",
+      "weight": "light",
+      "phosphor": "browser-light"
+    },
+    {
+      "file": "tab_agent.svg",
+      "weight": "light",
+      "phosphor": "robot-light"
+    },
+    {
+      "file": "tab_benchmark.svg",
+      "weight": "light",
+      "phosphor": "gauge-light"
+    },
+    {
+      "file": "tab_file.svg",
+      "weight": "light",
+      "phosphor": "folder-open-light"
+    },
+    {
+      "file": "tab_remoteDesktop.svg",
+      "weight": "light",
+      "phosphor": "monitor-light"
+    },
+    {
+      "file": "tab_server.svg",
+      "weight": "light",
+      "phosphor": "hard-drives-light"
+    },
+    {
+      "file": "tab_snippet.svg",
+      "weight": "light",
+      "phosphor": "code-block-light"
+    },
+    {
+      "file": "tab_ssh.svg",
+      "weight": "light",
+      "phosphor": "terminal-window-light"
+    },
+    {
+      "file": "tab_virt.svg",
+      "weight": "light",
+      "phosphor": "cube-light"
+    },
+    {
+      "file": "tab_agent_selected.svg",
+      "weight": "fill",
+      "phosphor": "robot-fill"
+    },
+    {
+      "file": "tab_benchmark_selected.svg",
+      "weight": "fill",
+      "phosphor": "gauge-fill"
+    },
+    {
+      "file": "tab_file_selected.svg",
+      "weight": "fill",
+      "phosphor": "folder-open-fill"
+    },
+    {
+      "file": "tab_remoteDesktop_selected.svg",
+      "weight": "fill",
+      "phosphor": "monitor-fill"
+    },
+    {
+      "file": "tab_server_selected.svg",
+      "weight": "fill",
+      "phosphor": "hard-drives-fill"
+    },
+    {
+      "file": "tab_snippet_selected.svg",
+      "weight": "fill",
+      "phosphor": "code-block-fill"
+    },
+    {
+      "file": "tab_ssh_selected.svg",
+      "weight": "fill",
+      "phosphor": "terminal-window-fill"
+    },
+    {
+      "file": "tab_virt_selected.svg",
+      "weight": "fill",
+      "phosphor": "cube-fill"
+    }
+  ]
+}

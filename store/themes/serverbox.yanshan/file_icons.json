@@ -1,0 +1,20 @@
+{
+  "file_ext": [
+    {
+      "ext": "h",
+      "target": "file_c.svg"
+    },
+    {
+      "ext": "hpp",
+      "target": "file_cpp.svg"
+    },
+    {
+      "ext": "sql",
+      "target": "file_default.svg"
+    },
+    {
+      "ext": "yaml",
+      "target": "file_yml.svg"
+    }
+  ]
+}

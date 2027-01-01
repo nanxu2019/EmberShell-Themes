@@ -1,0 +1,7 @@
+id = "serverbox.yanshan-files"
+name = "远山墨"
+kind = "icons"
+# Material Icon Theme 墨色重映射，含文件夹与未知格式，36 枚
+[schema]
+min = 4
+max = 4

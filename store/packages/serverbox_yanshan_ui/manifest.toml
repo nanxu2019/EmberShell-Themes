@@ -1,0 +1,6 @@
+id = "serverbox.yanshan-ui"
+name = "远山墨 UI"
+kind = "icons-ui"
+[schema]
+min = 4
+max = 4

@@ -1,0 +1,732 @@
+#:schema https://raw.githubusercontent.com/lollipopkit/flutter_server_box/main/docs/schemas/fsbt-manifest.schema.json
+# 远山墨 · Yuanshan Ink — ServerShell 文艺主题包（schema 3）
+# 背景图取自「远山墨」：宣纸米白、淡墨青灰、山脊赭石、松烟墨。
+id = "serverbox.yanshan"
+name = "远山墨"
+modes = ["light"]
+
+[schema]
+min = 3
+max = 3
+
+[colors]
+mode = 1
+seed = 0xFF3F5963
+
+[colors.palette.light]
+primary = 0xFF3F5963
+onPrimary = 0xFFF7F3EA
+primaryContainer = 0xFFCBD9DB
+onPrimaryContainer = 0xFF1B2D34
+secondary = 0xFFA47A3C
+onSecondary = 0xFFFBF7EE
+secondaryContainer = 0xFFF0DFC0
+onSecondaryContainer = 0xFF3A2A12
+tertiary = 0xFF4E6E62
+onTertiary = 0xFFF4F8F3
+tertiaryContainer = 0xFFCFE0D5
+onTertiaryContainer = 0xFF1B3028
+error = 0xFFB45344
+onError = 0xFFFDF6F3
+errorContainer = 0xFFF6DAD3
+onErrorContainer = 0xFF4A1C15
+surface = 0xFFF4F0E6
+surfaceDim = 0xFFE7E1D4
+surfaceBright = 0xFFFBF8F1
+surfaceContainerLowest = 0xFFFCF9F3
+surfaceContainerLow = 0xFFF7F3E9
+surfaceContainer = 0xFFF1ECDE
+surfaceContainerHigh = 0xFFEAE4D5
+surfaceContainerHighest = 0xFFE3DCCB
+onSurface = 0xFF2E3438
+onSurfaceVariant = 0xFF666B69
+outline = 0xFF8E9189
+outlineVariant = 0xFFD6D0C1
+inverseSurface = 0xFF333C40
+onInverseSurface = 0xFFF3EFE6
+inversePrimary = 0xFFB8CDD2
+shadow = 0xFF1F2628
+scrim = 0xFF1F2628
+surfaceTint = 0
+
+# Cover 铺满：上半部宣纸留白承托顶栏与卡片，下半部山峦随滚动显现；压缩 WebP 随包携带。
+[background]
+type = "image"
+image = "background.webp"
+opacity = 0.42
+blur = 0
+
+[icons]
+style = "classic"
+
+[icons.images]
+"key.docker" = "icons/key_docker.svg"
+"key.ports" = "icons/key_ports.svg"
+"key.services" = "icons/key_services.svg"
+"key.share" = "icons/key_share.svg"
+"key.storage" = "icons/key_storage.svg"
+"keyDocker" = "icons/key_docker.svg"
+"keyPorts" = "icons/key_ports.svg"
+"keyServices" = "icons/key_services.svg"
+"keyShare" = "icons/key_share.svg"
+"keyStorage" = "icons/key_storage.svg"
+"key_docker" = "icons/key_docker.svg"
+"key_ports" = "icons/key_ports.svg"
+"key_services" = "icons/key_services.svg"
+"key_share" = "icons/key_share.svg"
+"key_storage" = "icons/key_storage.svg"
+"nav.123" = "icons/nav_123.svg"
+"nav.account.box" = "icons/nav_account_box.svg"
+"nav.accountBox" = "icons/nav_account_box.svg"
+"nav.add" = "icons/nav_add.svg"
+"nav.add.alarm" = "icons/nav_add_alarm.svg"
+"nav.addAlarm" = "icons/nav_add_alarm.svg"
+"nav.agent" = "icons/nav_agent.svg"
+"nav.alarm" = "icons/nav_alarm.svg"
+"nav.app" = "icons/nav_app.svg"
+"nav.article" = "icons/nav_article.svg"
+"nav.auto.awesome" = "icons/nav_auto_awesome.svg"
+"nav.auto.mode" = "icons/nav_auto_mode.svg"
+"nav.autoAwesome" = "icons/nav_auto_awesome.svg"
+"nav.autoMode" = "icons/nav_auto_mode.svg"
+"nav.back" = "icons/nav_back.svg"
+"nav.block" = "icons/nav_block.svg"
+"nav.blur" = "icons/nav_blur.svg"
+"nav.bolt" = "icons/nav_bolt.svg"
+"nav.chart.bar" = "icons/nav_chart_bar.svg"
+"nav.chartBar" = "icons/nav_chart_bar.svg"
+"nav.check" = "icons/nav_check.svg"
+"nav.chevron.right" = "icons/nav_chevron_right.svg"
+"nav.chevronRight" = "icons/nav_chevron_right.svg"
+"nav.clean" = "icons/nav_clean.svg"
+"nav.close" = "icons/nav_close.svg"
+"nav.cloud" = "icons/nav_cloud.svg"
+"nav.collapse" = "icons/nav_collapse.svg"
+"nav.copy" = "icons/nav_copy.svg"
+"nav.dark" = "icons/nav_dark.svg"
+"nav.dashboard" = "icons/nav_dashboard.svg"
+"nav.delete" = "icons/nav_delete.svg"
+"nav.desktop" = "icons/nav_desktop.svg"
+"nav.discard" = "icons/nav_delete.svg"
+"nav.disk" = "icons/nav_disk.svg"
+"nav.down" = "icons/nav_down.svg"
+"nav.download" = "icons/nav_download.svg"
+"nav.drag" = "icons/nav_drag.svg"
+"nav.edit" = "icons/nav_edit.svg"
+"nav.error" = "icons/nav_error.svg"
+"nav.expand" = "icons/nav_expand.svg"
+"nav.eye" = "icons/nav_eye.svg"
+"nav.eye.off" = "icons/nav_eye_off.svg"
+"nav.eyeOff" = "icons/nav_eye_off.svg"
+"nav.file.present" = "icons/nav_file_present.svg"
+"nav.filePresent" = "icons/nav_file_present.svg"
+"nav.folder" = "icons/nav_folder.svg"
+"nav.font" = "icons/nav_font.svg"
+"nav.fullscreen" = "icons/nav_fullscreen.svg"
+"nav.globe" = "icons/nav_globe.svg"
+"nav.grid.view" = "icons/nav_grid_view.svg"
+"nav.gridView" = "icons/nav_grid_view.svg"
+"nav.hdd" = "icons/nav_hdd.svg"
+"nav.health" = "icons/nav_health.svg"
+"nav.heartbeat" = "icons/nav_heartbeat.svg"
+"nav.help" = "icons/nav_help.svg"
+"nav.home" = "icons/nav_home.svg"
+"nav.iconPack" = "icons/nav_iconpack.svg"
+"nav.iconpack" = "icons/nav_iconpack.svg"
+"nav.inbox" = "icons/nav_inbox.svg"
+"nav.info" = "icons/nav_info.svg"
+"nav.key" = "icons/nav_key.svg"
+"nav.keyboard" = "icons/nav_keyboard.svg"
+"nav.light" = "icons/nav_light.svg"
+"nav.lightbulb" = "icons/nav_lightbulb.svg"
+"nav.line.height" = "icons/nav_line_height.svg"
+"nav.lineHeight" = "icons/nav_line_height.svg"
+"nav.link" = "icons/nav_link.svg"
+"nav.lock" = "icons/nav_lock.svg"
+"nav.map" = "icons/nav_map.svg"
+"nav.memory" = "icons/nav_memory.svg"
+"nav.more" = "icons/nav_more.svg"
+"nav.motion" = "icons/nav_motion.svg"
+"nav.net" = "icons/nav_net.svg"
+"nav.network" = "icons/nav_network.svg"
+"nav.notes" = "icons/nav_notes.svg"
+"nav.number123" = "icons/nav_123.svg"
+"nav.opacity" = "icons/nav_blur.svg"
+"nav.palette" = "icons/nav_palette.svg"
+"nav.password" = "icons/nav_password.svg"
+"nav.person" = "icons/nav_person.svg"
+"nav.pip" = "icons/nav_pip.svg"
+"nav.play" = "icons/nav_play.svg"
+"nav.power" = "icons/nav_power.svg"
+"nav.privacy" = "icons/nav_privacy.svg"
+"nav.process" = "icons/nav_process.svg"
+"nav.qr.code.scanner" = "icons/nav_qr_code_scanner.svg"
+"nav.qrCodeScanner" = "icons/nav_qr_code_scanner.svg"
+"nav.ram" = "icons/nav_ram.svg"
+"nav.reboot" = "icons/nav_reboot.svg"
+"nav.refresh" = "icons/nav_refresh.svg"
+"nav.rename" = "icons/nav_rename.svg"
+"nav.restart.alt" = "icons/nav_restart_alt.svg"
+"nav.restartAlt" = "icons/nav_restart_alt.svg"
+"nav.save" = "icons/nav_save.svg"
+"nav.schedule" = "icons/nav_schedule.svg"
+"nav.scheme" = "icons/nav_scheme.svg"
+"nav.search" = "icons/nav_search.svg"
+"nav.search.off" = "icons/nav_search_off.svg"
+"nav.searchOff" = "icons/nav_search_off.svg"
+"nav.sell" = "icons/nav_sell.svg"
+"nav.server" = "icons/nav_server.svg"
+"nav.settings" = "icons/nav_settings.svg"
+"nav.share" = "icons/nav_share.svg"
+"nav.shield" = "icons/nav_shield.svg"
+"nav.show.chart" = "icons/nav_show_chart.svg"
+"nav.showChart" = "icons/nav_show_chart.svg"
+"nav.snippet" = "icons/nav_snippet.svg"
+"nav.sort" = "icons/nav_sort.svg"
+"nav.speed" = "icons/nav_speed.svg"
+"nav.storage" = "icons/nav_storage.svg"
+"nav.store" = "icons/nav_store.svg"
+"nav.style" = "icons/nav_style.svg"
+"nav.swap" = "icons/nav_swap.svg"
+"nav.swap.horiz" = "icons/nav_swap_horiz.svg"
+"nav.swapHoriz" = "icons/nav_swap_horiz.svg"
+"nav.tabs" = "icons/nav_tabs.svg"
+"nav.tag" = "icons/nav_tag.svg"
+"nav.terminal" = "icons/nav_terminal.svg"
+"nav.theme.mode" = "icons/nav_theme_mode.svg"
+"nav.themeMode" = "icons/nav_theme_mode.svg"
+"nav.thermostat" = "icons/nav_thermostat.svg"
+"nav.tips.and.updates" = "icons/nav_tips_and_updates.svg"
+"nav.tipsAndUpdates" = "icons/nav_tips_and_updates.svg"
+"nav.traffic" = "icons/nav_traffic.svg"
+"nav.transfer" = "icons/nav_transfer.svg"
+"nav.translate" = "icons/nav_translate.svg"
+"nav.tune" = "icons/nav_tune.svg"
+"nav.tv" = "icons/nav_tv.svg"
+"nav.undo" = "icons/nav_undo.svg"
+"nav.unfoldMore" = "icons/nav_unfoldMore.svg"
+"nav.unlock" = "icons/nav_unlock.svg"
+"nav.up" = "icons/nav_up.svg"
+"nav.user" = "icons/nav_person.svg"
+"nav.users" = "icons/nav_users.svg"
+"nav.view.agenda" = "icons/nav_view_agenda.svg"
+"nav.view.in.ar" = "icons/nav_view_in_ar.svg"
+"nav.view.list" = "icons/nav_view_list.svg"
+"nav.viewAgenda" = "icons/nav_view_agenda.svg"
+"nav.viewInAr" = "icons/nav_view_in_ar.svg"
+"nav.viewList" = "icons/nav_view_list.svg"
+"nav.wallpaper" = "icons/nav_wallpaper.svg"
+"nav.warning" = "icons/nav_warning.svg"
+"nav.web" = "icons/nav_web.svg"
+"nav123" = "icons/nav_123.svg"
+"navAccountBox" = "icons/nav_account_box.svg"
+"navAdd" = "icons/nav_add.svg"
+"navAddAlarm" = "icons/nav_add_alarm.svg"
+"navAgent" = "icons/nav_agent.svg"
+"navAlarm" = "icons/nav_alarm.svg"
+"navApp" = "icons/nav_app.svg"
+"navArticle" = "icons/nav_article.svg"
+"navAutoAwesome" = "icons/nav_auto_awesome.svg"
+"navAutoMode" = "icons/nav_auto_mode.svg"
+"navBack" = "icons/nav_back.svg"
+"navBlock" = "icons/nav_block.svg"
+"navBlur" = "icons/nav_blur.svg"
+"navBolt" = "icons/nav_bolt.svg"
+"navChartBar" = "icons/nav_chart_bar.svg"
+"navCheck" = "icons/nav_check.svg"
+"navChevronRight" = "icons/nav_chevron_right.svg"
+"navClean" = "icons/nav_clean.svg"
+"navClose" = "icons/nav_close.svg"
+"navCloud" = "icons/nav_cloud.svg"
+"navCollapse" = "icons/nav_collapse.svg"
+"navCopy" = "icons/nav_copy.svg"
+"navDark" = "icons/nav_dark.svg"
+"navDashboard" = "icons/nav_dashboard.svg"
+"navDelete" = "icons/nav_delete.svg"
+"navDesktop" = "icons/nav_desktop.svg"
+"navDisk" = "icons/nav_disk.svg"
+"navDown" = "icons/nav_down.svg"
+"navDownload" = "icons/nav_download.svg"
+"navDrag" = "icons/nav_drag.svg"
+"navEdit" = "icons/nav_edit.svg"
+"navError" = "icons/nav_error.svg"
+"navExpand" = "icons/nav_expand.svg"
+"navEye" = "icons/nav_eye.svg"
+"navEyeOff" = "icons/nav_eye_off.svg"
+"navFilePresent" = "icons/nav_file_present.svg"
+"navFolder" = "icons/nav_folder.svg"
+"navFont" = "icons/nav_font.svg"
+"navFullscreen" = "icons/nav_fullscreen.svg"
+"navGlobe" = "icons/nav_globe.svg"
+"navGridView" = "icons/nav_grid_view.svg"
+"navHdd" = "icons/nav_hdd.svg"
+"navHealth" = "icons/nav_health.svg"
+"navHeartbeat" = "icons/nav_heartbeat.svg"
+"navHelp" = "icons/nav_help.svg"
+"navHome" = "icons/nav_home.svg"
+"navIconpack" = "icons/nav_iconpack.svg"
+"navInbox" = "icons/nav_inbox.svg"
+"navInfo" = "icons/nav_info.svg"
+"navKey" = "icons/nav_key.svg"
+"navKeyboard" = "icons/nav_keyboard.svg"
+"navLight" = "icons/nav_light.svg"
+"navLightbulb" = "icons/nav_lightbulb.svg"
+"navLineHeight" = "icons/nav_line_height.svg"
+"navLink" = "icons/nav_link.svg"
+"navLock" = "icons/nav_lock.svg"
+"navMap" = "icons/nav_map.svg"
+"navMemory" = "icons/nav_memory.svg"
+"navMore" = "icons/nav_more.svg"
+"navMotion" = "icons/nav_motion.svg"
+"navNet" = "icons/nav_net.svg"
+"navNetwork" = "icons/nav_network.svg"
+"navNotes" = "icons/nav_notes.svg"
+"navOpacity" = "icons/nav_opacity.svg"
+"navPalette" = "icons/nav_palette.svg"
+"navPassword" = "icons/nav_password.svg"
+"navPerson" = "icons/nav_person.svg"
+"navPip" = "icons/nav_pip.svg"
+"navPlay" = "icons/nav_play.svg"
+"navPower" = "icons/nav_power.svg"
+"navPrivacy" = "icons/nav_privacy.svg"
+"navProcess" = "icons/nav_process.svg"
+"navQrCodeScanner" = "icons/nav_qr_code_scanner.svg"
+"navRam" = "icons/nav_ram.svg"
+"navReboot" = "icons/nav_reboot.svg"
+"navRefresh" = "icons/nav_refresh.svg"
+"navRename" = "icons/nav_rename.svg"
+"navRestartAlt" = "icons/nav_restart_alt.svg"
+"navSave" = "icons/nav_save.svg"
+"navSchedule" = "icons/nav_schedule.svg"
+"navScheme" = "icons/nav_scheme.svg"
+"navSearch" = "icons/nav_search.svg"
+"navSearchOff" = "icons/nav_search_off.svg"
+"navSell" = "icons/nav_sell.svg"
+"navServer" = "icons/nav_server.svg"
+"navSettings" = "icons/nav_settings.svg"
+"navShare" = "icons/nav_share.svg"
+"navShield" = "icons/nav_shield.svg"
+"navShowChart" = "icons/nav_show_chart.svg"
+"navSnippet" = "icons/nav_snippet.svg"
+"navSort" = "icons/nav_sort.svg"
+"navSpeed" = "icons/nav_speed.svg"
+"navStorage" = "icons/nav_storage.svg"
+"navStore" = "icons/nav_store.svg"
+"navStyle" = "icons/nav_style.svg"
+"navSwap" = "icons/nav_swap.svg"
+"navSwapHoriz" = "icons/nav_swap_horiz.svg"
+"navTabs" = "icons/nav_tabs.svg"
+"navTag" = "icons/nav_tag.svg"
+"navTerminal" = "icons/nav_terminal.svg"
+"navThemeMode" = "icons/nav_theme_mode.svg"
+"navThermostat" = "icons/nav_thermostat.svg"
+"navTipsAndUpdates" = "icons/nav_tips_and_updates.svg"
+"navTraffic" = "icons/nav_traffic.svg"
+"navTransfer" = "icons/nav_transfer.svg"
+"navTranslate" = "icons/nav_translate.svg"
+"navTune" = "icons/nav_tune.svg"
+"navTv" = "icons/nav_tv.svg"
+"navUndo" = "icons/nav_undo.svg"
+"navUnfoldMore" = "icons/nav_unfoldMore.svg"
+"navUnlock" = "icons/nav_unlock.svg"
+"navUp" = "icons/nav_up.svg"
+"navUsers" = "icons/nav_users.svg"
+"navViewAgenda" = "icons/nav_view_agenda.svg"
+"navViewInAr" = "icons/nav_view_in_ar.svg"
+"navViewList" = "icons/nav_view_list.svg"
+"navWallpaper" = "icons/nav_wallpaper.svg"
+"navWarning" = "icons/nav_warning.svg"
+"navWeb" = "icons/nav_web.svg"
+"nav_123" = "icons/nav_123.svg"
+"nav_account_box" = "icons/nav_account_box.svg"
+"nav_add" = "icons/nav_add.svg"
+"nav_add_alarm" = "icons/nav_add_alarm.svg"
+"nav_agent" = "icons/nav_agent.svg"
+"nav_alarm" = "icons/nav_alarm.svg"
+"nav_app" = "icons/nav_app.svg"
+"nav_article" = "icons/nav_article.svg"
+"nav_auto_awesome" = "icons/nav_auto_awesome.svg"
+"nav_auto_mode" = "icons/nav_auto_mode.svg"
+"nav_back" = "icons/nav_back.svg"
+"nav_block" = "icons/nav_block.svg"
+"nav_blur" = "icons/nav_blur.svg"
+"nav_bolt" = "icons/nav_bolt.svg"
+"nav_chart_bar" = "icons/nav_chart_bar.svg"
+"nav_check" = "icons/nav_check.svg"
+"nav_chevron_right" = "icons/nav_chevron_right.svg"
+"nav_clean" = "icons/nav_clean.svg"
+"nav_close" = "icons/nav_close.svg"
+"nav_cloud" = "icons/nav_cloud.svg"
+"nav_collapse" = "icons/nav_collapse.svg"
+"nav_copy" = "icons/nav_copy.svg"
+"nav_dark" = "icons/nav_dark.svg"
+"nav_dashboard" = "icons/nav_dashboard.svg"
+"nav_delete" = "icons/nav_delete.svg"
+"nav_desktop" = "icons/nav_desktop.svg"
+"nav_disk" = "icons/nav_disk.svg"
+"nav_down" = "icons/nav_down.svg"
+"nav_download" = "icons/nav_download.svg"
+"nav_drag" = "icons/nav_drag.svg"
+"nav_edit" = "icons/nav_edit.svg"
+"nav_error" = "icons/nav_error.svg"
+"nav_expand" = "icons/nav_expand.svg"
+"nav_eye" = "icons/nav_eye.svg"
+"nav_eye_off" = "icons/nav_eye_off.svg"
+"nav_file_present" = "icons/nav_file_present.svg"
+"nav_folder" = "icons/nav_folder.svg"
+"nav_font" = "icons/nav_font.svg"
+"nav_fullscreen" = "icons/nav_fullscreen.svg"
+"nav_globe" = "icons/nav_globe.svg"
+"nav_grid_view" = "icons/nav_grid_view.svg"
+"nav_hdd" = "icons/nav_hdd.svg"
+"nav_health" = "icons/nav_health.svg"
+"nav_heartbeat" = "icons/nav_heartbeat.svg"
+"nav_help" = "icons/nav_help.svg"
+"nav_home" = "icons/nav_home.svg"
+"nav_iconpack" = "icons/nav_iconpack.svg"
+"nav_inbox" = "icons/nav_inbox.svg"
+"nav_info" = "icons/nav_info.svg"
+"nav_key" = "icons/nav_key.svg"
+"nav_keyboard" = "icons/nav_keyboard.svg"
+"nav_light" = "icons/nav_light.svg"
+"nav_lightbulb" = "icons/nav_lightbulb.svg"
+"nav_line_height" = "icons/nav_line_height.svg"
+"nav_link" = "icons/nav_link.svg"
+"nav_lock" = "icons/nav_lock.svg"
+"nav_map" = "icons/nav_map.svg"
+"nav_memory" = "icons/nav_memory.svg"
+"nav_more" = "icons/nav_more.svg"
+"nav_motion" = "icons/nav_motion.svg"
+"nav_net" = "icons/nav_net.svg"
+"nav_network" = "icons/nav_network.svg"
+"nav_notes" = "icons/nav_notes.svg"
+"nav_opacity" = "icons/nav_opacity.svg"
+"nav_palette" = "icons/nav_palette.svg"
+"nav_password" = "icons/nav_password.svg"
+"nav_person" = "icons/nav_person.svg"
+"nav_pip" = "icons/nav_pip.svg"
+"nav_play" = "icons/nav_play.svg"
+"nav_power" = "icons/nav_power.svg"
+"nav_privacy" = "icons/nav_privacy.svg"
+"nav_process" = "icons/nav_process.svg"
+"nav_qr_code_scanner" = "icons/nav_qr_code_scanner.svg"
+"nav_ram" = "icons/nav_ram.svg"
+"nav_reboot" = "icons/nav_reboot.svg"
+"nav_refresh" = "icons/nav_refresh.svg"
+"nav_rename" = "icons/nav_rename.svg"
+"nav_restart_alt" = "icons/nav_restart_alt.svg"
+"nav_save" = "icons/nav_save.svg"
+"nav_schedule" = "icons/nav_schedule.svg"
+"nav_scheme" = "icons/nav_scheme.svg"
+"nav_search" = "icons/nav_search.svg"
+"nav_search_off" = "icons/nav_search_off.svg"
+"nav_sell" = "icons/nav_sell.svg"
+"nav_server" = "icons/nav_server.svg"
+"nav_settings" = "icons/nav_settings.svg"
+"nav_share" = "icons/nav_share.svg"
+"nav_shield" = "icons/nav_shield.svg"
+"nav_show_chart" = "icons/nav_show_chart.svg"
+"nav_snippet" = "icons/nav_snippet.svg"
+"nav_sort" = "icons/nav_sort.svg"
+"nav_speed" = "icons/nav_speed.svg"
+"nav_storage" = "icons/nav_storage.svg"
+"nav_store" = "icons/nav_store.svg"
+"nav_style" = "icons/nav_style.svg"
+"nav_swap" = "icons/nav_swap.svg"
+"nav_swap_horiz" = "icons/nav_swap_horiz.svg"
+"nav_tabs" = "icons/nav_tabs.svg"
+"nav_tag" = "icons/nav_tag.svg"
+"nav_terminal" = "icons/nav_terminal.svg"
+"nav_theme_mode" = "icons/nav_theme_mode.svg"
+"nav_thermostat" = "icons/nav_thermostat.svg"
+"nav_tips_and_updates" = "icons/nav_tips_and_updates.svg"
+"nav_traffic" = "icons/nav_traffic.svg"
+"nav_transfer" = "icons/nav_transfer.svg"
+"nav_translate" = "icons/nav_translate.svg"
+"nav_tune" = "icons/nav_tune.svg"
+"nav_tv" = "icons/nav_tv.svg"
+"nav_undo" = "icons/nav_undo.svg"
+"nav_unfoldMore" = "icons/nav_unfoldMore.svg"
+"nav_unlock" = "icons/nav_unlock.svg"
+"nav_up" = "icons/nav_up.svg"
+"nav_users" = "icons/nav_users.svg"
+"nav_view_agenda" = "icons/nav_view_agenda.svg"
+"nav_view_in_ar" = "icons/nav_view_in_ar.svg"
+"nav_view_list" = "icons/nav_view_list.svg"
+"nav_wallpaper" = "icons/nav_wallpaper.svg"
+"nav_warning" = "icons/nav_warning.svg"
+"nav_web" = "icons/nav_web.svg"
+"tab.agent" = "icons/tab_agent.svg"
+"tab.agent.selected" = "icons/tab_agent_selected.svg"
+"tab.benchmark" = "icons/tab_benchmark.svg"
+"tab.benchmark.selected" = "icons/tab_benchmark_selected.svg"
+"tab.file" = "icons/tab_file.svg"
+"tab.file.selected" = "icons/tab_file_selected.svg"
+"tab.remoteDesktop" = "icons/tab_remoteDesktop.svg"
+"tab.remoteDesktop.selected" = "icons/tab_remoteDesktop_selected.svg"
+"tab.server" = "icons/tab_server.svg"
+"tab.server.selected" = "icons/tab_server_selected.svg"
+"tab.snippet" = "icons/tab_snippet.svg"
+"tab.snippet.selected" = "icons/tab_snippet_selected.svg"
+"tab.ssh" = "icons/tab_ssh.svg"
+"tab.ssh.selected" = "icons/tab_ssh_selected.svg"
+"tab.virt" = "icons/tab_virt.svg"
+"tab.virt.selected" = "icons/tab_virt_selected.svg"
+"tabAgent" = "icons/tab_agent.svg"
+"tabAgentSelected" = "icons/tab_agent_selected.svg"
+"tabBenchmark" = "icons/tab_benchmark.svg"
+"tabBenchmarkSelected" = "icons/tab_benchmark_selected.svg"
+"tabFile" = "icons/tab_file.svg"
+"tabFileSelected" = "icons/tab_file_selected.svg"
+"tabRemoteDesktop" = "icons/tab_remoteDesktop.svg"
+"tabRemoteDesktopSelected" = "icons/tab_remoteDesktop_selected.svg"
+"tabServer" = "icons/tab_server.svg"
+"tabServerSelected" = "icons/tab_server_selected.svg"
+"tabSnippet" = "icons/tab_snippet.svg"
+"tabSnippetSelected" = "icons/tab_snippet_selected.svg"
+"tabSsh" = "icons/tab_ssh.svg"
+"tabSshSelected" = "icons/tab_ssh_selected.svg"
+"tabVirt" = "icons/tab_virt.svg"
+"tabVirtSelected" = "icons/tab_virt_selected.svg"
+"tab_agent" = "icons/tab_agent.svg"
+"tab_agent_selected" = "icons/tab_agent_selected.svg"
+"tab_benchmark" = "icons/tab_benchmark.svg"
+"tab_benchmark_selected" = "icons/tab_benchmark_selected.svg"
+"tab_file" = "icons/tab_file.svg"
+"tab_file_selected" = "icons/tab_file_selected.svg"
+"tab_remoteDesktop" = "icons/tab_remoteDesktop.svg"
+"tab_remoteDesktop_selected" = "icons/tab_remoteDesktop_selected.svg"
+"tab_server" = "icons/tab_server.svg"
+"tab_server_selected" = "icons/tab_server_selected.svg"
+"tab_snippet" = "icons/tab_snippet.svg"
+"tab_snippet_selected" = "icons/tab_snippet_selected.svg"
+"tab_ssh" = "icons/tab_ssh.svg"
+"tab_ssh_selected" = "icons/tab_ssh_selected.svg"
+"tab_virt" = "icons/tab_virt.svg"
+"tab_virt_selected" = "icons/tab_virt_selected.svg"
+
+[icons.colors]
+"tab.server.selected" = "primary"
+"tab.ssh.selected" = "tertiary"
+"tab.file.selected" = "secondary"
+"tab.snippet.selected" = "secondary"
+"tab.agent.selected" = "tertiary"
+"tab.benchmark.selected" = "secondary"
+"tab.remoteDesktop.selected" = "primary"
+"tab.virt.selected" = "primary"
+"nav.terminal" = "tertiary"
+"nav.key" = "secondary"
+"nav.cloud" = "primary"
+"nav.agent" = "tertiary"
+"nav.download" = "tertiary"
+"nav.folder" = "secondary"
+
+[splash]
+color = "surface"
+logo = "splash_logo.svg"
+duration = 600
+
+[shapes]
+card = 12
+tile = 8
+button = 10
+
+[components.card]
+backgroundColor = "surfaceContainerLowest"
+radius = 12
+borderWidth = 1
+borderColor = "outlineVariant"
+elevation = 0
+surfaceTintColor = 0
+margin = [5, 4, 5, 4]
+
+[components.tile]
+selectedTileColor = "primaryContainer"
+selectedColor = "onPrimaryContainer"
+iconColor = "onSurfaceVariant"
+radius = 8
+
+[components.button]
+backgroundColor = "primary"
+foregroundColor = "onPrimary"
+radius = 10
+elevation = 0
+padding = [16, 9, 16, 9]
+minHeight = 34
+
+[components.button.hovered]
+backgroundColor = 0xFF4E6A73
+
+[components.button.pressed]
+overlayColor = 0x26000000
+
+[components.button.focused]
+borderColor = "secondary"
+borderWidth = 2
+
+[components.button.disabled]
+backgroundColor = "surfaceContainerHighest"
+foregroundColor = "outline"
+
+[components.input]
+filled = true
+fillColor = "surfaceContainerLowest"
+radius = 10
+borderColor = "outlineVariant"
+borderWidth = 1
+focusedBorderColor = "primary"
+errorBorderColor = "error"
+padding = [12, 8, 12, 8]
+
+[components.navigation]
+backgroundColor = "surfaceContainerLowest"
+indicatorColor = "primaryContainer"
+indicatorRadius = 12
+selectedIconColor = "primary"
+unselectedIconColor = "onSurfaceVariant"
+selectedLabelColor = "primary"
+unselectedLabelColor = "onSurfaceVariant"
+elevation = 0
+
+[components.dialog]
+backgroundColor = "surfaceContainerLowest"
+radius = 14
+borderColor = "outlineVariant"
+borderWidth = 1
+elevation = 0
+surfaceTintColor = 0
+barrierColor = 0x66000000
+
+[components.sheet]
+backgroundColor = "surfaceContainerLowest"
+radius = 16
+elevation = 0
+surfaceTintColor = 0
+dragHandleColor = "outlineVariant"
+
+[components.textButton]
+foregroundColor = "primary"
+overlayColor = 0x143F5963
+radius = 6
+padding = [8, 4, 8, 4]
+minHeight = 28
+
+[components.textButton.disabled]
+foregroundColor = "outline"
+
+[components.outlinedButton]
+foregroundColor = "onSurface"
+borderColor = "outlineVariant"
+borderWidth = 1
+radius = 10
+padding = [14, 6, 14, 6]
+minHeight = 32
+
+[components.outlinedButton.hovered]
+borderColor = "primary"
+
+[components.iconButton]
+foregroundColor = "onSurfaceVariant"
+overlayColor = 0x143F5963
+radius = 8
+iconSize = 20
+
+[components.search]
+backgroundColor = "surfaceContainerLowest"
+radius = 10
+borderColor = "outlineVariant"
+borderWidth = 1
+iconColor = "onSurfaceVariant"
+textColor = "onSurface"
+hintColor = "outline"
+height = 34
+
+[components.appBar]
+backgroundColor = "surface"
+foregroundColor = "onSurface"
+iconColor = "onSurfaceVariant"
+elevation = 0
+surfaceTintColor = 0
+
+[components.segmented]
+backgroundColor = "surfaceContainer"
+selectedColor = "surfaceContainerLowest"
+textColor = "onSurfaceVariant"
+selectedTextColor = "onSurface"
+radius = 8
+
+[components.sidebar]
+selectedColor = "primaryContainer"
+textColor = "onSurfaceVariant"
+selectedTextColor = "onPrimaryContainer"
+iconColor = "outline"
+selectedIconColor = "primary"
+radius = 6
+
+[components.menu]
+backgroundColor = "surfaceContainerLowest"
+textColor = "onSurface"
+radius = 10
+borderColor = "outlineVariant"
+borderWidth = 1
+elevation = 1
+surfaceTintColor = 0
+
+[components.tooltip]
+backgroundColor = "surfaceContainerHigh"
+textColor = "onSurface"
+radius = 6
+borderColor = "outlineVariant"
+borderWidth = 1
+padding = [8, 4, 8, 4]
+
+[components.toast]
+backgroundColor = "inverseSurface"
+textColor = "onInverseSurface"
+radius = 10
+borderColor = "outlineVariant"
+borderWidth = 0
+elevation = 1
+
+[components.switch]
+thumbColor = "outline"
+trackColor = "surfaceContainerHighest"
+trackOutlineColor = "outlineVariant"
+selectedThumbColor = "onPrimary"
+selectedTrackColor = "primary"
+selectedTrackOutlineColor = 0
+
+[components.slider]
+activeTrackColor = "primary"
+inactiveTrackColor = "outlineVariant"
+thumbColor = "primary"
+trackHeight = 3
+
+[components.progress]
+color = "primary"
+trackColor = "outlineVariant"
+thickness = 3
+radius = 2
+
+[components.badge]
+backgroundColor = "secondary"
+textColor = "onSecondary"
+
+[components.chip]
+backgroundColor = "surfaceContainer"
+selectedColor = "primaryContainer"
+textColor = "onSurface"
+radius = 8
+borderWidth = 0
+
+[components.divider]
+color = "outlineVariant"
+thickness = 1
+
+[components.scrollbar]
+thumbColor = 0x668E9189
+radius = 3
+thickness = 6
+
+[layout]
+density = "standard"

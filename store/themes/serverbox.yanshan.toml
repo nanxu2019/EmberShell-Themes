@@ -1,0 +1,16 @@
+id = "serverbox.yanshan"
+name = "远山墨"
+homepage = "https://github.com/nanxu2019/EmberShell-Themes/tree/main/store/themes/serverbox.yanshan"
+license = "MIT"
+
+[description]
+en = "Yuanshan Ink: rice-paper cream, distant misty mountains, slate blue and ochre accents, with bespoke 174-icon ink-line UI pack and 36 parchment file icons."
+zh = "远山墨：宣纸米白、淡墨青灰远山与赭石点染，配专属 174 枚水墨线描 UI 图标与 36 枚宣纸类型墨纹文件图标。"
+zh-TW = "遠山墨：宣紙米白、淡墨青灰遠山與赭石點染，配專屬 174 枚水墨線描 UI 圖示與 36 枚宣紙類型墨紋檔案圖示。"
+
+[[version]]
+version = "1.0.0"
+schema_min = 3
+schema_max = 3
+sha256 = "5506a31e5c5dbe7396e81669056244bb266778da1551c82711cbfb532911dc5e"
+size = 310594

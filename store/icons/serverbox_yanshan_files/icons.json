@@ -1,0 +1,316 @@
+{
+  "source": {
+    "name": "Material Icon Theme",
+    "package": "material-icon-theme",
+    "version": "5.41.0",
+    "license": "MIT",
+    "repository": "https://github.com/material-extensions/vscode-material-icon-theme"
+  },
+  "auxiliarySource": {
+    "name": "Phosphor Icons",
+    "package": "@phosphor-icons/core",
+    "version": "2.1.1",
+    "license": "MIT",
+    "repository": "https://github.com/phosphor-icons/core"
+  },
+  "modifications": "仅保留原始 SVG 图形并重映射 fill 颜色到远山墨墨色（墨青 #3F5963 / 黛蓝 #4A6B7C / 苔绿 #4E6E62 / 赭石 #A47A3C / 松烟灰 #666B69 与对应淡墨底纹）；file_link.svg 采用 Phosphor Icons link-simple-light 并着色 #4A6B7C。",
+  "palette": {
+    "paper": "#F7F3E9",
+    "inkTeal": "#3F5963",
+    "indigoGray": "#4A6B7C",
+    "mossGreen": "#4E6E62",
+    "ochre": "#A47A3C",
+    "sootGray": "#666B69"
+  },
+  "count": 36,
+  "icons": [
+    {
+      "file": "file_c.svg",
+      "type": "c",
+      "semantic": "C 源码",
+      "source": "Material Icon Theme",
+      "sourceFile": "c.svg",
+      "baseColor": "#3F5963"
+    },
+    {
+      "file": "file_conf.svg",
+      "type": "conf",
+      "semantic": "配置文件",
+      "source": "Material Icon Theme",
+      "sourceFile": "settings.svg",
+      "baseColor": "#A47A3C"
+    },
+    {
+      "file": "file_cpp.svg",
+      "type": "cpp",
+      "semantic": "C++ 源码",
+      "source": "Material Icon Theme",
+      "sourceFile": "cpp.svg",
+      "baseColor": "#3F5963"
+    },
+    {
+      "file": "file_css.svg",
+      "type": "css",
+      "semantic": "CSS 样式",
+      "source": "Material Icon Theme",
+      "sourceFile": "css.svg",
+      "baseColor": "#4A6B7C"
+    },
+    {
+      "file": "file_dart.svg",
+      "type": "dart",
+      "semantic": "Dart 源码",
+      "source": "Material Icon Theme",
+      "sourceFile": "dart.svg",
+      "baseColor": "#3F5963"
+    },
+    {
+      "file": "file_default.svg",
+      "type": "default",
+      "semantic": "未知格式 / 默认文件",
+      "source": "Material Icon Theme",
+      "sourceFile": "file.svg",
+      "baseColor": "#666B69"
+    },
+    {
+      "file": "file_dir.svg",
+      "type": "dir",
+      "semantic": "文件夹",
+      "source": "Material Icon Theme",
+      "sourceFile": "folder.svg",
+      "baseColor": "#A47A3C"
+    },
+    {
+      "file": "file_dockerfile.svg",
+      "type": "dockerfile",
+      "semantic": "Dockerfile 构建文件",
+      "source": "Material Icon Theme",
+      "sourceFile": "docker.svg",
+      "baseColor": "#3F5963"
+    },
+    {
+      "file": "file_erl.svg",
+      "type": "erl",
+      "semantic": "Erlang 源码",
+      "source": "Material Icon Theme",
+      "sourceFile": "erlang.svg",
+      "baseColor": "#4E6E62"
+    },
+    {
+      "file": "file_ex.svg",
+      "type": "ex",
+      "semantic": "Elixir 源码",
+      "source": "Material Icon Theme",
+      "sourceFile": "elixir.svg",
+      "baseColor": "#4E6E62"
+    },
+    {
+      "file": "file_gitignore.svg",
+      "type": "gitignore",
+      "semantic": ".gitignore 规则",
+      "source": "Material Icon Theme",
+      "sourceFile": "git.svg",
+      "baseColor": "#A47A3C"
+    },
+    {
+      "file": "file_go.svg",
+      "type": "go",
+      "semantic": "Go 源码",
+      "source": "Material Icon Theme",
+      "sourceFile": "go.svg",
+      "baseColor": "#3F5963"
+    },
+    {
+      "file": "file_graphql.svg",
+      "type": "graphql",
+      "semantic": "GraphQL 模式",
+      "source": "Material Icon Theme",
+      "sourceFile": "graphql.svg",
+      "baseColor": "#A47A3C"
+    },
+    {
+      "file": "file_html.svg",
+      "type": "html",
+      "semantic": "HTML 文档",
+      "source": "Material Icon Theme",
+      "sourceFile": "html.svg",
+      "baseColor": "#4A6B7C"
+    },
+    {
+      "file": "file_java.svg",
+      "type": "java",
+      "semantic": "Java 源码",
+      "source": "Material Icon Theme",
+      "sourceFile": "java.svg",
+      "baseColor": "#3F5963"
+    },
+    {
+      "file": "file_js.svg",
+      "type": "js",
+      "semantic": "JavaScript 源码",
+      "source": "Material Icon Theme",
+      "sourceFile": "javascript.svg",
+      "baseColor": "#4A6B7C"
+    },
+    {
+      "file": "file_json.svg",
+      "type": "json",
+      "semantic": "JSON 数据",
+      "source": "Material Icon Theme",
+      "sourceFile": "json.svg",
+      "baseColor": "#A47A3C"
+    },
+    {
+      "file": "file_jsx.svg",
+      "type": "jsx",
+      "semantic": "JSX / React",
+      "source": "Material Icon Theme",
+      "sourceFile": "react.svg",
+      "baseColor": "#4A6B7C"
+    },
+    {
+      "file": "file_kt.svg",
+      "type": "kt",
+      "semantic": "Kotlin 源码",
+      "source": "Material Icon Theme",
+      "sourceFile": "kotlin.svg",
+      "baseColor": "#3F5963"
+    },
+    {
+      "file": "file_link.svg",
+      "type": "link",
+      "semantic": "软链接 / 符号链接",
+      "source": "Phosphor Icons",
+      "sourceFile": "link-simple-light.svg",
+      "baseColor": "#4A6B7C"
+    },
+    {
+      "file": "file_lua.svg",
+      "type": "lua",
+      "semantic": "Lua 源码",
+      "source": "Material Icon Theme",
+      "sourceFile": "lua.svg",
+      "baseColor": "#4E6E62"
+    },
+    {
+      "file": "file_md.svg",
+      "type": "md",
+      "semantic": "Markdown 文档",
+      "source": "Material Icon Theme",
+      "sourceFile": "markdown.svg",
+      "baseColor": "#A47A3C"
+    },
+    {
+      "file": "file_php.svg",
+      "type": "php",
+      "semantic": "PHP 源码",
+      "source": "Material Icon Theme",
+      "sourceFile": "php.svg",
+      "baseColor": "#4E6E62"
+    },
+    {
+      "file": "file_pl.svg",
+      "type": "pl",
+      "semantic": "Perl 源码",
+      "source": "Material Icon Theme",
+      "sourceFile": "perl.svg",
+      "baseColor": "#4E6E62"
+    },
+    {
+      "file": "file_py.svg",
+      "type": "py",
+      "semantic": "Python 源码",
+      "source": "Material Icon Theme",
+      "sourceFile": "python.svg",
+      "baseColor": "#4E6E62"
+    },
+    {
+      "file": "file_rb.svg",
+      "type": "rb",
+      "semantic": "Ruby 源码",
+      "source": "Material Icon Theme",
+      "sourceFile": "ruby.svg",
+      "baseColor": "#4E6E62"
+    },
+    {
+      "file": "file_rs.svg",
+      "type": "rs",
+      "semantic": "Rust 源码",
+      "source": "Material Icon Theme",
+      "sourceFile": "rust.svg",
+      "baseColor": "#3F5963"
+    },
+    {
+      "file": "file_sass.svg",
+      "type": "sass",
+      "semantic": "Sass 样式",
+      "source": "Material Icon Theme",
+      "sourceFile": "sass.svg",
+      "baseColor": "#4E6E62"
+    },
+    {
+      "file": "file_scss.svg",
+      "type": "scss",
+      "semantic": "SCSS 样式",
+      "source": "Material Icon Theme",
+      "sourceFile": "sass.svg",
+      "baseColor": "#4E6E62"
+    },
+    {
+      "file": "file_sh.svg",
+      "type": "sh",
+      "semantic": "Shell 脚本",
+      "source": "Material Icon Theme",
+      "sourceFile": "console.svg",
+      "baseColor": "#4A6B7C"
+    },
+    {
+      "file": "file_swift.svg",
+      "type": "swift",
+      "semantic": "Swift 源码",
+      "source": "Material Icon Theme",
+      "sourceFile": "swift.svg",
+      "baseColor": "#3F5963"
+    },
+    {
+      "file": "file_ts.svg",
+      "type": "ts",
+      "semantic": "TypeScript 源码",
+      "source": "Material Icon Theme",
+      "sourceFile": "typescript.svg",
+      "baseColor": "#3F5963"
+    },
+    {
+      "file": "file_tsx.svg",
+      "type": "tsx",
+      "semantic": "TSX / React TypeScript",
+      "source": "Material Icon Theme",
+      "sourceFile": "react_ts.svg",
+      "baseColor": "#3F5963"
+    },
+    {
+      "file": "file_vue.svg",
+      "type": "vue",
+      "semantic": "Vue 单文件组件",
+      "source": "Material Icon Theme",
+      "sourceFile": "vue.svg",
+      "baseColor": "#4E6E62"
+    },
+    {
+      "file": "file_xml.svg",
+      "type": "xml",
+      "semantic": "XML 文档",
+      "source": "Material Icon Theme",
+      "sourceFile": "xml.svg",
+      "baseColor": "#4A6B7C"
+    },
+    {
+      "file": "file_yml.svg",
+      "type": "yml",
+      "semantic": "YAML 配置",
+      "source": "Material Icon Theme",
+      "sourceFile": "yaml.svg",
+      "baseColor": "#A47A3C"
+    }
+  ]
+}

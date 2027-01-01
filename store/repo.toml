@@ -1,0 +1,12 @@
+# EmberShell / ServerBox 主题商店托管仓库（镜像 `store/` 结构）
+#
+# 目录约定与上游 flutter_server_box 的 `store/` 一致：
+#   themes/<id>.toml   主题 listing（版本、sha256、size）
+#   themes/<id>/       主题源目录（manifest.toml、图标、背景图等）
+#   packages/<id>/     图标包与展平后的主题包目录
+#   icons/<id>/        文件图标包
+#
+# 第三方主题在作者自己的仓库发布后，将仓库地址加入上游
+# `assets/catalog/repos.toml` 即可被应用的主题商店读取。
+schema = 1
+name = "EmberShell Themes（远山墨）"
